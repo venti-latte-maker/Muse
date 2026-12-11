@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Muse.Api/Muse.Api.csproj" />
+  <Project Path="Muse.Api.Tests/Muse.Api.Tests.csproj" />
 </Solution>
